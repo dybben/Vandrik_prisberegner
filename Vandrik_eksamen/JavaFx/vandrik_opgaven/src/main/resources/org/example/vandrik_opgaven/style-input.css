@@ -1,0 +1,759 @@
+/*
+ * INPUT SIDE CSS - Vandris Prisberegner
+ * WCAG 2.1 Level AA compliant - Fully Responsive
+ * Til input-side.fxml
+ */
+
+/* ===== 0. SCROLLBAR STYLING ===== */
+.scroll-bar {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #F0F0F0;
+    -fx-border-color: transparent;
+    -fx-background-radius: 8px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #C1C1C1;
+    -fx-background-radius: 8px;
+    -fx-background-insets: 2px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #A8A8A8;
+}
+
+.scroll-bar .thumb:pressed {
+    -fx-background-color: #1485B8;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-padding: 2px;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: #5D6D7E;
+    -fx-shape: "M 0 0 L 4 4 L 8 0 Z";
+}
+
+.scroll-bar .increment-arrow:hover,
+.scroll-bar .decrement-arrow:hover {
+    -fx-background-color: #062633;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #C1C1C1;
+    -fx-background-radius: 8px;
+    -fx-pref-width: 12px;
+}
+
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #C1C1C1;
+    -fx-background-radius: 8px;
+    -fx-pref-height: 12px;
+}
+
+.scroll-bar:vertical .track {
+    -fx-pref-width: 12px;
+}
+
+.scroll-bar:horizontal .track {
+    -fx-pref-height: 12px;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .corner {
+    -fx-background-color: transparent;
+}
+
+/* ===== 1. ENHANCED BASE STYLES ===== */
+.root {
+    -fx-primary-dark: #062633;
+    -fx-primary-main: #1A5D8A;
+    -fx-primary-light: #1485B8;
+    -fx-accent-color: #FF6B35;
+    -fx-success-color: #27AE60;
+    -fx-warning-color: #E67E22;
+    -fx-error-color: #E74C3C;
+
+    -fx-background-light: #FDFDFD;
+    -fx-surface-light: #F0F7FA;
+    -fx-text-dark: #062633;
+    -fx-text-light: #FDFDFD;
+    -fx-text-muted: #5D6D7E;
+
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #FDFDFD;
+}
+
+/* Forbedret global focus */
+*:focused {
+    -fx-focus-color: #1485B8;
+    -fx-faint-focus-color: #1485B833;
+}
+
+/* ===== 2. ENHANCED MAIN CONTAINER ===== */
+.main-container {
+    -fx-background-color: #FDFDFD;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.12), 25, 0, 0, 6);
+    -fx-padding: 24px;
+    -fx-spacing: 28px;
+    -fx-max-width: 1200px;
+    -fx-alignment: TOP_CENTER;
+}
+
+/* ===== 3. FORBEDRET HEADER SECTION ===== */
+.header-container {
+    -fx-alignment: CENTER;
+    -fx-spacing: 16px;
+    -fx-padding: 24px 0 32px 0;
+    -fx-background-color: #FDFDFD;
+}
+
+.header-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+
+.header-subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #5D6D7E;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-font-weight: bold;
+}
+
+/* ===== 4. IMPROVED SIZE SELECTION DISPLAY ===== */
+.size-container {
+    -fx-alignment: CENTER;
+    -fx-spacing: 12px;
+    -fx-padding: 20px 24px;
+    -fx-background-color: #F0F7FA;
+    -fx-background-radius: 16px;
+    -fx-border-color: #1485B8;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 16px;
+    -fx-max-width: 1800px;
+}
+
+.size-label {
+    -fx-font-size: 15px;
+    -fx-text-fill: #5D6D7E;
+    -fx-font-weight: bold;
+}
+
+.selected-size-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+}
+
+/* Highlight for selected size */
+.selected-size-highlight {
+    -fx-background-color: #e7f5ff;
+    -fx-border-color: #339af0;
+}
+
+/* ===== 5. ENHANCED CUSTOMER TYPE SELECTION ===== */
+.customer-container {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 16px;
+    -fx-padding: 24px;
+    -fx-background-color: #F0F7FA;
+    -fx-background-radius: 16px;
+    -fx-border-color: #E5E8E8;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-max-width: 500px;
+}
+
+.customer-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+}
+
+.customer-options-container {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 20px;
+    -fx-padding: 12px 0;
+}
+
+/* Forbedret radio button styling */
+.radio-button {
+    -fx-cursor: hand;
+    -fx-font-size: 16px;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 16px;
+    -fx-background-radius: 10px;
+    -fx-background-color: transparent;
+}
+
+.radio-button:hover {
+    -fx-background-color: #E8F4FD;
+}
+
+.radio-button:selected {
+    -fx-background-color: #D4EDFF;
+}
+
+.radio-button .radio {
+    -fx-border-color: #5D6D7E;
+    -fx-border-width: 2px;
+    -fx-background-color: #FFFFFF;
+}
+
+.radio-button:selected .radio {
+    -fx-border-color: #1485B8;
+    -fx-background-color: #1485B8;
+}
+
+.radio-button .dot {
+    -fx-background-color: transparent;
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: #FFFFFF;
+}
+
+.customer-hint {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5D6D7E;
+    -fx-wrap-text: true;
+}
+
+/* ===== 6. ENHANCED QUANTITY INPUT ===== */
+.quantity-container {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 16px;
+    -fx-padding: 24px;
+    -fx-background-color: #F0F7FA;
+    -fx-background-radius: 16px;
+    -fx-border-color: #E5E8E8;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-max-width: 500px;
+}
+
+.quantity-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+}
+
+.quantity-textfield {
+    -fx-pref-height: 56px;
+    -fx-padding: 16px 20px;
+    -fx-font-size: 18px;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-color: #5D6D7E;
+    -fx-border-width: 2px;
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #062633;
+    -fx-font-weight: bold;
+}
+
+.quantity-textfield:focused {
+    -fx-border-color: #1485B8;
+    -fx-border-width: 3px;
+    -fx-background-color: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(20, 133, 184, 0.2), 10, 0, 0, 3);
+}
+
+.quantity-hint {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5D6D7E;
+    -fx-wrap-text: true;
+}
+
+/* ===== 7. ENHANCED BOTTLE SELECTION - RESPONSIVE ===== */
+.bottles-main-container {
+    -fx-spacing: 20px;
+    -fx-padding: 24px;
+    -fx-background-color: #FDFDFD;
+    -fx-alignment: CENTER;
+}
+
+.bottles-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-text-alignment: center;
+}
+
+.bottles-row {
+    -fx-spacing: 24px;
+    -fx-alignment: CENTER;
+}
+
+/* Base bottle button styles */
+.bottle-button {
+    -fx-alignment: CENTER;
+    -fx-content-display: top;
+    -fx-padding: 20px 16px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-cursor: hand;
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D0D3D4;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.1), 12, 0, 3, 4);
+
+    /* Default mobile size */
+    -fx-pref-width: 140px;
+    -fx-pref-height: 120px;
+    -fx-min-width: 130px;
+    -fx-min-height: 110px;
+}
+
+.bottle-button-selected {
+    -fx-background-color: #E8F4FD;
+    -fx-border-color: #1485B8;
+    -fx-border-width: 3px;
+    -fx-effect: dropshadow(gaussian, rgba(20, 133, 184, 0.25), 16, 0, 4, 6);
+}
+
+.bottle-button:hover {
+    -fx-border-color: #1485B8;
+    -fx-background-color: #F5FBFF;
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.15), 14, 0, 4, 5);
+}
+
+/* Bottle labels */
+.bottle-size-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-text-fill: #062633;
+}
+
+.bottle-size-label-selected {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+}
+
+.bottle-description-label {
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-max-width: 140px;
+    -fx-text-fill: #5D6D7E;
+    -fx-font-weight: bold;
+}
+
+.bottle-description-label-selected {
+    -fx-font-size: 14px;
+    -fx-text-fill: #1485B8;
+    -fx-font-weight: bold;
+}
+
+/* ===== 8. RESPONSIVE BOTTLE LAYOUTS ===== */
+
+/* 📱 Mobile Layout (2 rows) */
+.bottles-main-container.mobile-layout .bottles-row {
+    -fx-spacing: 16px;
+}
+
+.bottles-main-container.mobile-layout .bottle-button,
+.bottles-main-container.mobile-layout .bottle-button-selected {
+    -fx-pref-width: 140px;
+    -fx-pref-height: 120px;
+    -fx-min-width: 130px;
+    -fx-min-height: 110px;
+    -fx-padding: 16px 12px;
+}
+
+.bottles-main-container.mobile-layout .bottle-size-label {
+    -fx-font-size: 14px;
+}
+
+/* 📱 Tablet Small Layout (all 4 in one row) */
+.bottles-main-container.tablet-small-layout .bottles-row {
+    -fx-spacing: 20px;
+}
+
+.bottles-main-container.tablet-small-layout .bottle-button,
+.bottles-main-container.tablet-small-layout .bottle-button-selected {
+    -fx-pref-width: 150px;
+    -fx-pref-height: 130px;
+    -fx-min-width: 140px;
+    -fx-min-height: 120px;
+}
+
+/* 📱 Tablet Layout (all 4 in one row) */
+.bottles-main-container.tablet-layout .bottles-row {
+    -fx-spacing: 24px;
+}
+
+.bottles-main-container.tablet-layout .bottle-button,
+.bottles-main-container.tablet-layout .bottle-button-selected {
+    -fx-pref-width: 160px;
+    -fx-pref-height: 140px;
+    -fx-min-width: 150px;
+    -fx-min-height: 130px;
+}
+
+.bottles-main-container.tablet-layout .bottle-size-label {
+    -fx-font-size: 15px;
+}
+
+/* 🖥️ Desktop Layout (all 4 in one row) */
+.bottles-main-container.desktop-layout .bottles-row {
+    -fx-spacing: 28px;
+}
+
+.bottles-main-container.desktop-layout .bottle-button,
+.bottles-main-container.desktop-layout .bottle-button-selected {
+    -fx-pref-width: 170px;
+    -fx-pref-height: 150px;
+    -fx-min-width: 160px;
+    -fx-min-height: 140px;
+    -fx-padding: 20px 16px;
+}
+
+.bottles-main-container.desktop-layout .bottle-size-label {
+    -fx-font-size: 16px;
+}
+
+/* 🖥️ Large Desktop Layout (all 4 in one row) */
+.bottles-main-container.large-desktop-layout .bottles-row {
+    -fx-spacing: 32px;
+}
+
+.bottles-main-container.large-desktop-layout .bottle-button,
+.bottles-main-container.large-desktop-layout .bottle-button-selected {
+    -fx-pref-width: 190px;
+    -fx-pref-height: 170px;
+    -fx-min-width: 180px;
+    -fx-min-height: 160px;
+    -fx-padding: 24px 20px;
+}
+
+.bottles-main-container.large-desktop-layout .bottle-size-label {
+    -fx-font-size: 17px;
+}
+
+/* ===== 9. ENHANCED CALCULATE BUTTON ===== */
+.button-container {
+    -fx-alignment: CENTER;
+    -fx-spacing: 16px;
+    -fx-padding: 32px 0 24px 0;
+    -fx-background-color: #FDFDFD;
+}
+
+.calculate-button {
+    -fx-background-color: linear-gradient(to bottom, #1A5D8A, #1485B8);
+    -fx-text-fill: #FDFDFD;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14px;
+    -fx-padding: 20px 40px;
+    -fx-pref-height: 64px;
+    -fx-min-width: 260px;
+    -fx-max-width: 380px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(26, 93, 138, 0.3), 12, 0, 4, 6);
+    -fx-border-color: #062633;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 14px;
+}
+
+.calculate-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #062633, #1A5D8A);
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.4), 16, 0, 6, 8);
+}
+
+.calculate-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #062633, #1485B8);
+}
+
+.calculate-button:disabled {
+    -fx-background-color: #BDC3C7;
+    -fx-text-fill: #7F8C8D;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 4, 0, 1, 2);
+    -fx-cursor: default;
+}
+
+/* ===== 10. ENHANCED RESULT SECTION ===== */
+.result-container {
+    -fx-alignment: CENTER;
+    -fx-spacing: 16px;
+    -fx-padding: 24px 20px;
+    -fx-background-color: #F0F7FA;
+    -fx-background-radius: 16px;
+    -fx-border-color: #1485B8;
+    -fx-border-width: 2px;
+    -fx-border-radius: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.15), 12, 0, 4, 4);
+    -fx-max-width: 480px;
+}
+
+.result-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+
+.result-amount {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.1), 0, 0, 1, 1);
+}
+
+.result-details {
+    -fx-font-size: 15px;
+    -fx-text-fill: #5D6D7E;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+}
+
+/* ===== 11. ACCESSIBILITY & FOCUS STATES ===== */
+.bottle-button:focused, .calculate-button:focused,
+.quantity-textfield:focused, .radio-button:focused {
+    -fx-border-color: #1485B8;
+    -fx-border-width: 3px;
+    -fx-effect: dropshadow(gaussian, rgba(20, 133, 184, 0.4), 12, 0, 0, 4);
+}
+
+/* ===== 12. UTILITY CLASSES ===== */
+.text-center {
+    -fx-text-alignment: center;
+}
+
+.text-left {
+    -fx-text-alignment: left;
+}
+
+.text-right {
+    -fx-text-alignment: right;
+}
+
+.font-bold {
+    -fx-font-weight: bold;
+}
+
+.text-primary {
+    -fx-text-fill: #062633;
+}
+
+.text-muted {
+    -fx-text-fill: #5D6D7E;
+}
+
+.text-accent {
+    -fx-text-fill: #1485B8;
+}
+
+.bg-surface {
+    -fx-background-color: #F0F7FA;
+}
+
+.bg-light {
+    -fx-background-color: #FDFDFD;
+}
+
+.rounded-lg {
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+}
+
+.rounded-xl {
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+}
+
+.shadow-sm {
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.08), 8, 0, 2, 2);
+}
+
+.shadow-md {
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.12), 12, 0, 3, 4);
+}
+
+.shadow-lg {
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.16), 16, 0, 4, 6);
+}
+
+/* ===== 13. BOTTLE VISUAL ELEMENTS ===== */
+.bottle-body {
+    -fx-arc-width: 10;
+    -fx-arc-height: 10;
+}
+
+.bottle-neck {
+    -fx-arc-width: 5;
+    -fx-arc-height: 5;
+}
+
+.bottle-visual {
+    -fx-alignment: TOP_CENTER;
+}
+
+/* ===== 14. NEW STYLES FOR YOUR FXML ===== */
+
+/* Logo section */
+.logo-section {
+    -fx-alignment: CENTER;
+    -fx-spacing: 8px;
+    -fx-padding: 0 0 20px 0;
+}
+
+.logo-image {
+    -fx-effect: dropshadow(gaussian, rgba(6, 38, 51, 0.1), 8, 0, 2, 2);
+}
+
+.app-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5D6D7E;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+}
+
+/* Section containers */
+.section-container {
+    -fx-background-color: #F0F7FA;
+    -fx-background-radius: 16px;
+    -fx-border-color: #E5E8E8;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-padding: 24px;
+    -fx-spacing: 12px;
+    -fx-max-width: 600px;
+}
+
+.section-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+}
+
+.section-label {
+    -fx-font-family: "Segoe UI Emoji", "Apple Color Emoji", "Android Emoji", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #000000;
+}
+
+.section-container {
+    -fx-padding: 15px;
+}
+
+.bottles-grid-container {
+    -fx-spacing: 10px;
+}
+
+.instruction-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5D6D7E;
+    -fx-wrap-text: true;
+}
+
+/* Input labels */
+.input-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+}
+
+/* Bottles grid container */
+.bottles-grid-container {
+    -fx-alignment: CENTER;
+    -fx-spacing: 16px;
+    -fx-padding: 16px 0;
+}
+
+/* Customer options */
+.customer-option {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 4px;
+}
+
+.option-description {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5D6D7E;
+    -fx-wrap-text: true;
+    -fx-padding: 0 0 0 32px;
+}
+
+/* Hint text */
+.hint-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5D6D7E;
+    -fx-font-style: italic;
+    -fx-wrap-text: true;
+}
+
+/* Button section */
+.button-section {
+    -fx-alignment: CENTER;
+    -fx-spacing: 8px;
+    -fx-padding: 20px 0;
+}
+
+.button-hint {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5D6D7E;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+
+/* Info container */
+.info-container {
+    -fx-background-color: #E8F4FD;
+    -fx-background-radius: 12px;
+    -fx-border-color: #1485B8;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+    -fx-padding: 20px;
+    -fx-spacing: 12px;
+    -fx-max-width: 500px;
+}
+
+.info-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #062633;
+    -fx-wrap-text: true;
+}
+
+.info-steps {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 8px;
+    -fx-padding: 0 0 0 16px;
+}
+
+.info-step {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5D6D7E;
+    -fx-wrap-text: true;
+}

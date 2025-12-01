@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<VBox alignment="TOP_CENTER" spacing="0" styleClass="resultat-root" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.vandrik_opgaven.ResultatController">
+
+    <!-- Header med ikon -->
+    <VBox alignment="CENTER" prefHeight="0.0" prefWidth="0.0" spacing="15" styleClass="header-container">
+        <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../Vandrik_logo.png" />
+            </image>
+        </ImageView>
+        <Label styleClass="header-title" text="Vandris Prisberegner!" />
+        <Label styleClass="header-subtitle" text="Her er dit resultat" />
+    </VBox>
+
+    <!-- Resultat kort -->
+    <VBox alignment="CENTER" spacing="20" styleClass="resultat-kort">
+
+        <!-- Oversigt -->
+        <VBox alignment="CENTER_LEFT" spacing="12" styleClass="oversigt-container">
+            <!-- Størrelse -->
+            <HBox alignment="CENTER_LEFT" spacing="10" styleClass="info-row">
+                <Label styleClass="info-label" text="📏 Størrelse" />
+                <Label fx:id="storrelseLabel" styleClass="info-value" text="0.5L" />
+            </HBox>
+
+            <!-- Antal -->
+            <HBox alignment="CENTER_LEFT" spacing="10" styleClass="info-row">
+                <Label styleClass="info-label" text="🔢 Antal" />
+                <Label fx:id="antalLabel" styleClass="info-value" text="5 stk" />
+            </HBox>
+
+            <!-- Kundetype -->
+            <HBox alignment="CENTER_LEFT" spacing="10" styleClass="info-row">
+                <Label styleClass="info-label" text="👤 Kundetype" />
+                <Label fx:id="kundetypeLabel" styleClass="info-value" text="DK Kunde" />
+            </HBox>
+        </VBox>
+
+        <!-- Separator -->
+        <Rectangle height="2" styleClass="separator" width="280" />
+
+        <!-- Total pris (fremhævet) -->
+        <VBox alignment="CENTER" spacing="8" styleClass="pris-container">
+            <Label styleClass="pris-title" text="Total Beløb" />
+            <HBox alignment="BASELINE_CENTER" spacing="8">
+                <Label fx:id="prisLabel" styleClass="pris-belob" text="15.00" />
+                <Label fx:id="valutaLabel" styleClass="pris-valuta" text="DKK" />
+            </HBox>
+            <Label styleClass="pris-hint" text="Beløbet vil blive udbetalt ved pantstationen" />
+        </VBox>
+    </VBox>
+
+    <!-- Handlingsknapper -->
+    <VBox alignment="CENTER" spacing="12" styleClass="knap-container">
+        <Button fx:id="nyBeregningKnap" onMouseEntered="#onButtonHover" onMouseExited="#onButtonExit" styleClass="primary-button" text="🔄 Ny Beregning" />
+        <Button fx:id="tilbageKnap" onMouseEntered="#onButtonHover" onMouseExited="#onButtonExit" styleClass="secondary-button" text="← Tilbage til Start" />
+    </VBox>
+
+    <!-- Extra hjælp -->
+    <VBox alignment="CENTER" spacing="5" styleClass="hjaelp-container">
+        <Label styleClass="hjaelp-text" text="💡 Tip: Gem dit resultat som reference" />
+        <Label styleClass="hjaelp-text" text="Du kan altid lave en ny beregning" />
+    </VBox>
+
+</VBox>

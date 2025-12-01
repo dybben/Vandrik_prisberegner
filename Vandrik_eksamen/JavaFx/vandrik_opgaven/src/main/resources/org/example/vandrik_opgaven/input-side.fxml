@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<ScrollPane fitToWidth="true" styleClass="scroll-pane" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.vandrik_opgaven.InputController">
+    <content>
+        <VBox alignment="TOP_CENTER" spacing="25" styleClass="main-container">
+            <padding><Insets top="20" right="20" bottom="40" left="20"/></padding>
+
+            <!-- Logo sektion -->
+            <VBox alignment="CENTER" spacing="10" styleClass="logo-section">
+                <ImageView fitWidth="280.0" preserveRatio="true" styleClass="logo-image">
+                    <image>
+                        <Image url="@../../../Vandrik_logo.png" />
+                    </image>
+                </ImageView>
+                <Label styleClass="app-subtitle" text="Vandriks prisberegner" />
+            </VBox>
+
+            <!-- Hovedoverskrift -->
+            <VBox alignment="CENTER" spacing="8" styleClass="header-container">
+                <Label styleClass="header-title" text="Prisberegner" />
+                <Label styleClass="header-subtitle" text="Beregn din pris på vand" />
+            </VBox>
+
+            <!-- Valgt størrelse visning - Highlighted -->
+            <VBox alignment="CENTER" spacing="12" styleClass="size-container selected-size-highlight">
+                <Label styleClass="section-label" text="📏 VALGT STØRRELSE" />
+                <Label fx:id="valgtStorrelseLabel" styleClass="selected-size-label" text="Vælg en størrelse" />
+                <Label styleClass="instruction-text" text="Tryk på en flaske nedenfor for at vælge" />
+            </VBox>
+
+            <!-- Flasker sektion -->
+            <VBox alignment="CENTER_LEFT" spacing="15" styleClass="section-container">
+                <Label styleClass="section-label" text="🥤 VÆLG FLASKESTØRRELSE" />
+                <Label styleClass="instruction-text" text="Vælg den størrelse der passer til din flaske:" />
+                <VBox fx:id="flaskerContainer" styleClass="bottles-grid-container" VBox.vgrow="ALWAYS" />
+            </VBox>
+
+            <!-- Antal input sektion -->
+            <VBox alignment="CENTER_LEFT" spacing="15" styleClass="section-container">
+                <Label styleClass="section-label" text="🔢 ANTAL FLASKER" />
+                <VBox spacing="8">
+                    <Label styleClass="input-label" text="Hvor mange flasker har du?" />
+                    <TextField fx:id="antalFlaskerTextField"
+                               promptText="Fx: 5, 10, 25..."
+                               styleClass="quantity-textfield" />
+                </VBox>
+                <Label styleClass="hint-text" text="💡 Tip: Indtast kun tal - vi beregner resten automatisk" />
+            </VBox>
+
+            <!-- Kundetype sektion -->
+            <VBox alignment="CENTER_LEFT" spacing="15" styleClass="section-container">
+                <Label styleClass="section-label" text="👤 KUNDETYPE" />
+                <VBox spacing="10">
+                    <Label styleClass="input-label" text="Hvem køber du som?" />
+
+                    <HBox alignment="CENTER_LEFT" spacing="30" styleClass="customer-options-container">
+                        <VBox alignment="CENTER_LEFT" spacing="8" styleClass="customer-option">
+                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                <RadioButton fx:id="dkRadioButton" styleClass="radio-button" text="🇩🇰 DK Kunde" selected="true">
+                                    <toggleGroup>
+                                        <ToggleGroup fx:id="kundeTypeGroup" />
+                                    </toggleGroup>
+                                </RadioButton>
+                            </HBox>
+                            <Label styleClass="option-description" text=" Dansk kunde " />
+                        </VBox>
+
+                        <VBox alignment="CENTER_LEFT" spacing="8" styleClass="customer-option">
+                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                <RadioButton fx:id="euRadioButton" styleClass="radio-button" text="🇪🇺 EU Kunde" toggleGroup="$kundeTypeGroup" />
+                            </HBox>
+                            <Label styleClass="option-description" text="EU udenlandsk kunde" />
+                        </VBox>
+                    </HBox>
+                </VBox>
+                <Label styleClass="hint-text" text="💡 Vælg kundetype for korrekt prisberegning" />
+            </VBox>
+
+            <!-- Beregn knap sektion -->
+            <VBox alignment="CENTER" spacing="12" styleClass="button-section">
+                <Button fx:id="beregnKnap" styleClass="calculate-button" text="💰 BEREGN Prisen" />
+                <Label styleClass="button-hint" text="Klik for at se din samlede prisværdi" />
+            </VBox>
+
+            <!-- Info boks -->
+            <VBox alignment="CENTER" spacing="8" styleClass="info-container">
+                <Label styleClass="info-title" text="💡 Sådan fungerer det:" />
+                <VBox alignment="CENTER_LEFT" spacing="5" styleClass="info-steps">
+                    <Label styleClass="info-step" text="1. Vælg flaskestørrelse" />
+                    <Label styleClass="info-step" text="2. Indtast antal flasker" />
+                    <Label styleClass="info-step" text="3. Vælg kundetype" />
+                    <Label styleClass="info-step" text="4. Klik på beregn knappen" />
+                </VBox>
+            </VBox>
+        </VBox>
+    </content>
+</ScrollPane>
